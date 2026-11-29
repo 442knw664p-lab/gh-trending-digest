@@ -6997,5 +6997,92 @@
         "reason": "游戏性能提升"
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1474596017,
+        "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+        "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+        "stars": 1800,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1474593596,
+        "full_name": "riveran0226/windows-explorer-blur-mica",
+        "html_url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+        "stars": 1559,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1474591563,
+        "full_name": "Riven-639/windows-dwm-blur-glass-customizer",
+        "html_url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
+        "stars": 1239,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1472898329,
+        "full_name": "DoubleGhosty/cool_fox",
+        "html_url": "https://github.com/DoubleGhosty/cool_fox",
+        "stars": 1145,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1473475459,
+        "full_name": "sol1560/Captae",
+        "html_url": "https://github.com/sol1560/Captae",
+        "stars": 884,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1473445698,
+        "full_name": "beautifulrem/tdl-next",
+        "html_url": "https://github.com/beautifulrem/tdl-next",
+        "stars": 778,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1473898691,
+        "full_name": "ZiZc3/VI-Patch",
+        "html_url": "https://github.com/ZiZc3/VI-Patch",
+        "stars": 747,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1473835621,
+        "full_name": "dazacode/vilauncher",
+        "html_url": "https://github.com/dazacode/vilauncher",
+        "stars": 735,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1473230635,
+        "full_name": "0x1A6C1A9Y/focus-clock",
+        "html_url": "https://github.com/0x1A6C1A9Y/focus-clock",
+        "stars": 557,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1472887718,
+        "full_name": "HSgod/ps5-fpsunlocker-gta6",
+        "html_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+        "stars": 544,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
