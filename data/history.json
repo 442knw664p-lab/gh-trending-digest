@@ -7346,5 +7346,124 @@
         "reason": "游戏离线状态管理器"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "type": "daily",
+    "count": 14,
+    "repos": [
+      {
+        "id": 1478103803,
+        "full_name": "Wangdev0/ebti",
+        "html_url": "https://github.com/Wangdev0/ebti",
+        "stars": 1160,
+        "score": 5,
+        "reason": "多链数据整合"
+      },
+      {
+        "id": 1477542128,
+        "full_name": "antfu/img-auto-parallax",
+        "html_url": "https://github.com/antfu/img-auto-parallax",
+        "stars": 747,
+        "score": 4,
+        "reason": "提供深度和视差效果"
+      },
+      {
+        "id": 1480450111,
+        "full_name": "mxhm11cr/WSM",
+        "html_url": "https://github.com/mxhm11cr/WSM",
+        "stars": 673,
+        "score": 4,
+        "reason": "跨平台运行macOS应用"
+      },
+      {
+        "id": 1477358974,
+        "full_name": "egretprairie62787/solana-bot-cli",
+        "html_url": "https://github.com/egretprairie62787/solana-bot-cli",
+        "stars": 580,
+        "score": 4,
+        "reason": "自动化交易"
+      },
+      {
+        "id": 1477354015,
+        "full_name": "douglas3554/uniswap-v4-mev-bot",
+        "html_url": "https://github.com/douglas3554/uniswap-v4-mev-bot",
+        "stars": 563,
+        "score": 4,
+        "reason": "套利交易"
+      },
+      {
+        "id": 1477388943,
+        "full_name": "finiteloop/truss",
+        "html_url": "https://github.com/finiteloop/truss",
+        "stars": 558,
+        "score": 4,
+        "reason": "智能体软件设计"
+      },
+      {
+        "id": 1476749632,
+        "full_name": "mocasus/unprompted",
+        "html_url": "https://github.com/mocasus/unprompted",
+        "stars": 527,
+        "score": 4,
+        "reason": "AI编码代理工具"
+      },
+      {
+        "id": 1477352781,
+        "full_name": "Mata60/jupiter-trading-bot",
+        "html_url": "https://github.com/Mata60/jupiter-trading-bot",
+        "stars": 453,
+        "score": 4,
+        "reason": "自动化交易"
+      },
+      {
+        "id": 1477423776,
+        "full_name": "owl663/minecraft-overlay-x64",
+        "html_url": "https://github.com/owl663/minecraft-overlay-x64",
+        "stars": 438,
+        "score": 4,
+        "reason": "Minecraft作弊"
+      },
+      {
+        "id": 1478572029,
+        "full_name": "NebuSec/ArtexPot",
+        "html_url": "https://github.com/NebuSec/ArtexPot",
+        "stars": 426,
+        "score": 4,
+        "reason": "蜜罐工具"
+      },
+      {
+        "id": 1477787589,
+        "full_name": "Futureppo/fuck_baidunetdisk",
+        "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
+        "stars": 397,
+        "score": 4,
+        "reason": "不限速下载"
+      },
+      {
+        "id": 1478397599,
+        "full_name": "quiccheese/code-blocks-session-manager",
+        "html_url": "https://github.com/quiccheese/code-blocks-session-manager",
+        "stars": 395,
+        "score": 4,
+        "reason": "代码块会话管理"
+      },
+      {
+        "id": 1481116531,
+        "full_name": "wrong-nebula/forma",
+        "html_url": "https://github.com/wrong-nebula/forma",
+        "stars": 390,
+        "score": 4,
+        "reason": "AI代理建模"
+      },
+      {
+        "id": 1478111800,
+        "full_name": "3kh0/portal-2",
+        "html_url": "https://github.com/3kh0/portal-2",
+        "stars": 380,
+        "score": 4,
+        "reason": "游戏源代码"
+      }
+    ]
   }
 ]
