@@ -7465,5 +7465,108 @@
         "reason": "游戏源代码"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "type": "daily",
+    "count": 12,
+    "repos": [
+      {
+        "id": 1481287807,
+        "full_name": "luka0x12/Lyra",
+        "html_url": "https://github.com/luka0x12/Lyra",
+        "stars": 621,
+        "score": 4,
+        "reason": "自然语言处理"
+      },
+      {
+        "id": 1480095863,
+        "full_name": "matheusmongarde/zapflow",
+        "html_url": "https://github.com/matheusmongarde/zapflow",
+        "stars": 321,
+        "score": 4,
+        "reason": "CRM工具"
+      },
+      {
+        "id": 1479885731,
+        "full_name": "0xjohnnydev/macbox-gdk",
+        "html_url": "https://github.com/0xjohnnydev/macbox-gdk",
+        "stars": 217,
+        "score": 4,
+        "reason": "游戏兼容"
+      },
+      {
+        "id": 1481344443,
+        "full_name": "TeacherPinpoint/LocalSend",
+        "html_url": "https://github.com/TeacherPinpoint/LocalSend",
+        "stars": 216,
+        "score": 4,
+        "reason": "文件传输"
+      },
+      {
+        "id": 1481344454,
+        "full_name": "ObsidianPacker/Stirling-PDF",
+        "html_url": "https://github.com/ObsidianPacker/Stirling-PDF",
+        "stars": 215,
+        "score": 4,
+        "reason": "PDF处理"
+      },
+      {
+        "id": 1481344464,
+        "full_name": "cementostrichsport/Optimizer",
+        "html_url": "https://github.com/cementostrichsport/Optimizer",
+        "stars": 214,
+        "score": 4,
+        "reason": "系统优化"
+      },
+      {
+        "id": 1481344444,
+        "full_name": "PrivateInverter/ComfyUI",
+        "html_url": "https://github.com/PrivateInverter/ComfyUI",
+        "stars": 214,
+        "score": 4,
+        "reason": "扩散模型"
+      },
+      {
+        "id": 1481344460,
+        "full_name": "SwimmerLadle/TranslucentTB",
+        "html_url": "https://github.com/SwimmerLadle/TranslucentTB",
+        "stars": 214,
+        "score": 4,
+        "reason": "桌面美化"
+      },
+      {
+        "id": 1481344442,
+        "full_name": "Yottaflatrack/ExplorerPatcher",
+        "html_url": "https://github.com/Yottaflatrack/ExplorerPatcher",
+        "stars": 214,
+        "score": 4,
+        "reason": "系统美化"
+      },
+      {
+        "id": 1481344479,
+        "full_name": "shellleechsalvage/Vencord",
+        "html_url": "https://github.com/shellleechsalvage/Vencord",
+        "stars": 214,
+        "score": 4,
+        "reason": "Discord模组"
+      },
+      {
+        "id": 1479797392,
+        "full_name": "seeARMS/keystone",
+        "html_url": "https://github.com/seeARMS/keystone",
+        "stars": 214,
+        "score": 4,
+        "reason": "AI安全"
+      },
+      {
+        "id": 1481344467,
+        "full_name": "BarrierPupa58/Upscayl",
+        "html_url": "https://github.com/BarrierPupa58/Upscayl",
+        "stars": 214,
+        "score": 4,
+        "reason": "图像处理"
+      }
+    ]
   }
 ]
