@@ -7568,5 +7568,60 @@
         "reason": "图像处理"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "type": "daily",
+    "count": 6,
+    "repos": [
+      {
+        "id": 1482299968,
+        "full_name": "RX-003/g1-multiline-research",
+        "html_url": "https://github.com/RX-003/g1-multiline-research",
+        "stars": 783,
+        "score": 4,
+        "reason": "提供实用操作手册"
+      },
+      {
+        "id": 1482049523,
+        "full_name": "sarvarbekabdupattoyev/dictator-win",
+        "html_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "stars": 754,
+        "score": 4,
+        "reason": "提供语音输入功能"
+      },
+      {
+        "id": 1483645702,
+        "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+        "html_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+        "stars": 508,
+        "score": 4,
+        "reason": "提供多种AI模型"
+      },
+      {
+        "id": 1483664307,
+        "full_name": "okimesem1983/blender-ai-mcp-addon",
+        "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "stars": 503,
+        "score": 4,
+        "reason": "增强Blender功能"
+      },
+      {
+        "id": 1481107156,
+        "full_name": "VRonGitHub/RustCord",
+        "html_url": "https://github.com/VRonGitHub/RustCord",
+        "stars": 493,
+        "score": 4,
+        "reason": "轻量级且原生"
+      },
+      {
+        "id": 1483184272,
+        "full_name": "DimitriFourny/vibeOS",
+        "html_url": "https://github.com/DimitriFourny/vibeOS",
+        "stars": 402,
+        "score": 4,
+        "reason": "独特的Rust操作系统"
+      }
+    ]
   }
 ]
