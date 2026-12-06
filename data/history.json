@@ -7623,5 +7623,52 @@
         "reason": "独特的Rust操作系统"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1482853152,
+        "full_name": "xikhar/pixelcore",
+        "html_url": "https://github.com/xikhar/pixelcore",
+        "stars": 493,
+        "score": 4,
+        "reason": "适用于像素艺术开发者"
+      },
+      {
+        "id": 1483794163,
+        "full_name": "google-deepmind/formal-papers",
+        "html_url": "https://github.com/google-deepmind/formal-papers",
+        "stars": 460,
+        "score": 4,
+        "reason": "适用于需要形式化验证的开发者"
+      },
+      {
+        "id": 1483727280,
+        "full_name": "viante-ai/free-face-recognition",
+        "html_url": "https://github.com/viante-ai/free-face-recognition",
+        "stars": 456,
+        "score": 4,
+        "reason": "适用于人脸识别开发"
+      },
+      {
+        "id": 1484189647,
+        "full_name": "vercel-labs/tui",
+        "html_url": "https://github.com/vercel-labs/tui",
+        "stars": 400,
+        "score": 4,
+        "reason": "适用于需要终端应用程序的开发者"
+      },
+      {
+        "id": 1482823965,
+        "full_name": "igorsyrbu/openboard",
+        "html_url": "https://github.com/igorsyrbu/openboard",
+        "stars": 220,
+        "score": 4,
+        "reason": "适用于macOS用户"
+      }
+    ]
   }
 ]
