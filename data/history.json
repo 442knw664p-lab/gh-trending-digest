@@ -7670,5 +7670,36 @@
         "reason": "适用于macOS用户"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1485412935,
+        "full_name": "HKUDS/Game-Anything",
+        "html_url": "https://github.com/HKUDS/Game-Anything",
+        "stars": 1391,
+        "score": 4,
+        "reason": "教育游戏平台"
+      },
+      {
+        "id": 1484701049,
+        "full_name": "suyash-singh101/fast-dpdfnet",
+        "html_url": "https://github.com/suyash-singh101/fast-dpdfnet",
+        "stars": 280,
+        "score": 4,
+        "reason": "音频处理工具"
+      },
+      {
+        "id": 1484825616,
+        "full_name": "matheusmongarde/pulse",
+        "html_url": "https://github.com/matheusmongarde/pulse",
+        "stars": 208,
+        "score": 4,
+        "reason": "诊所管理系统"
+      }
+    ]
   }
 ]
