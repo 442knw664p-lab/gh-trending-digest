@@ -7812,5 +7812,44 @@
         "reason": "安全加密工具"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "type": "daily",
+    "count": 4,
+    "repos": [
+      {
+        "id": 1489002418,
+        "full_name": "bunnymarcus/nano-banana-3-api",
+        "html_url": "https://github.com/bunnymarcus/nano-banana-3-api",
+        "stars": 777,
+        "score": 4,
+        "reason": "针对特定硬件的API客户端"
+      },
+      {
+        "id": 1487695960,
+        "full_name": "DominikScholz/walzer",
+        "html_url": "https://github.com/DominikScholz/walzer",
+        "stars": 548,
+        "score": 4,
+        "reason": "音频创作工具，支持AI和Rust/WASM"
+      },
+      {
+        "id": 1485816628,
+        "full_name": "mocasus/relay-hub",
+        "html_url": "https://github.com/mocasus/relay-hub",
+        "stars": 341,
+        "score": 4,
+        "reason": "自动化内容发布工具"
+      },
+      {
+        "id": 1487774744,
+        "full_name": "veristack-ai/face-recognition-api-javascript",
+        "html_url": "https://github.com/veristack-ai/face-recognition-api-javascript",
+        "stars": 243,
+        "score": 4,
+        "reason": "人脸识别API示例"
+      }
+    ]
   }
 ]
