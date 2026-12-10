@@ -7851,5 +7851,44 @@
         "reason": "人脸识别API示例"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "type": "daily",
+    "count": 4,
+    "repos": [
+      {
+        "id": 1489890511,
+        "full_name": "tiann/iDroid",
+        "html_url": "https://github.com/tiann/iDroid",
+        "stars": 3907,
+        "score": 5,
+        "reason": "跨平台开发工具"
+      },
+      {
+        "id": 1488329923,
+        "full_name": "RitOnchain/awesome-claude-trading",
+        "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "stars": 4141,
+        "score": 4,
+        "reason": "量化交易开发者工具"
+      },
+      {
+        "id": 1488346047,
+        "full_name": "erkamyaman/sleepytoken",
+        "html_url": "https://github.com/erkamyaman/sleepytoken",
+        "stars": 668,
+        "score": 4,
+        "reason": "自动化AI工具"
+      },
+      {
+        "id": 1489865387,
+        "full_name": "marselnenaj/tachyon",
+        "html_url": "https://github.com/marselnenaj/tachyon",
+        "stars": 318,
+        "score": 4,
+        "reason": "地理信息处理工具"
+      }
+    ]
   }
 ]
