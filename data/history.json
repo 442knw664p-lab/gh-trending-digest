@@ -7890,5 +7890,52 @@
         "reason": "地理信息处理工具"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1491559010,
+        "full_name": "51bodila/all-uncensored-ai",
+        "html_url": "https://github.com/51bodila/all-uncensored-ai",
+        "stars": 4038,
+        "score": 5,
+        "reason": "提供离线AI模型"
+      },
+      {
+        "id": 1490501084,
+        "full_name": "51bodila/quant-trading-math",
+        "html_url": "https://github.com/51bodila/quant-trading-math",
+        "stars": 3293,
+        "score": 4,
+        "reason": "量化交易工具"
+      },
+      {
+        "id": 1488390077,
+        "full_name": "anshpay/simbox",
+        "html_url": "https://github.com/anshpay/simbox",
+        "stars": 1595,
+        "score": 4,
+        "reason": "免费AI API资源"
+      },
+      {
+        "id": 1491626650,
+        "full_name": "anomalyco/tear",
+        "html_url": "https://github.com/anomalyco/tear",
+        "stars": 1358,
+        "score": 4,
+        "reason": "代码测试工具"
+      },
+      {
+        "id": 1488401333,
+        "full_name": "weightspacelabs/theta",
+        "html_url": "https://github.com/weightspacelabs/theta",
+        "stars": 653,
+        "score": 4,
+        "reason": "神经网络基础模型"
+      }
+    ]
   }
 ]
