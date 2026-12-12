@@ -7937,5 +7937,52 @@
         "reason": "神经网络基础模型"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1489850156,
+        "full_name": "Misakago/langcore-live2d-studio",
+        "html_url": "https://github.com/Misakago/langcore-live2d-studio",
+        "stars": 2835,
+        "score": 4,
+        "reason": "支持多平台和AR功能"
+      },
+      {
+        "id": 1491482026,
+        "full_name": "RitOnchain/awesome-free-ai-apis",
+        "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+        "stars": 2435,
+        "score": 4,
+        "reason": "提供丰富的AI资源"
+      },
+      {
+        "id": 1492447650,
+        "full_name": "CustodianSpire/Lossless-Scaling-2026",
+        "html_url": "https://github.com/CustodianSpire/Lossless-Scaling-2026",
+        "stars": 1015,
+        "score": 4,
+        "reason": "无损缩放功能"
+      },
+      {
+        "id": 1492178819,
+        "full_name": "ACE-Music/ACE-Music-V1-Flash",
+        "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "stars": 968,
+        "score": 4,
+        "reason": "音乐生成工具"
+      },
+      {
+        "id": 1493371032,
+        "full_name": "anomalyco/blood",
+        "html_url": "https://github.com/anomalyco/blood",
+        "stars": 681,
+        "score": 4,
+        "reason": "安全编程语言"
+      }
+    ]
   }
 ]
