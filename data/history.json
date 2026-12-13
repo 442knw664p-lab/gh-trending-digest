@@ -7984,5 +7984,20 @@
         "reason": "安全编程语言"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "type": "daily",
+    "count": 1,
+    "repos": [
+      {
+        "id": 1493205784,
+        "full_name": "51bodila/awesome-chatgpt-trading",
+        "html_url": "https://github.com/51bodila/awesome-chatgpt-trading",
+        "stars": 958,
+        "score": 4,
+        "reason": "结合AI和量化交易"
+      }
+    ]
   }
 ]
