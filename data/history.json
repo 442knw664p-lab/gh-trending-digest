@@ -7999,5 +7999,84 @@
         "reason": "结合AI和量化交易"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "count": 9,
+    "repos": [
+      {
+        "id": 1493270971,
+        "full_name": "ShintoKosei/Opusetta",
+        "html_url": "https://github.com/ShintoKosei/Opusetta",
+        "stars": 873,
+        "score": 5,
+        "reason": "增强Android系统定制功能"
+      },
+      {
+        "id": 1492916537,
+        "full_name": "petergpt/cpp-3d-styles",
+        "html_url": "https://github.com/petergpt/cpp-3d-styles",
+        "stars": 1557,
+        "score": 4,
+        "reason": "提供丰富的动画风格资源"
+      },
+      {
+        "id": 1493835409,
+        "full_name": "huami1314/Facet",
+        "html_url": "https://github.com/huami1314/Facet",
+        "stars": 854,
+        "score": 4,
+        "reason": "提供iOS系统定制功能"
+      },
+      {
+        "id": 1496333395,
+        "full_name": "philschmidd/veyra-wallet",
+        "html_url": "https://github.com/philschmidd/veyra-wallet",
+        "stars": 771,
+        "score": 4,
+        "reason": "提供加密货币钱包解决方案"
+      },
+      {
+        "id": 1493468849,
+        "full_name": "hejingzhouai/geminidock",
+        "html_url": "https://github.com/hejingzhouai/geminidock",
+        "stars": 759,
+        "score": 4,
+        "reason": "提高macOS Gemini.app的可用性"
+      },
+      {
+        "id": 1493660300,
+        "full_name": "zhenbai123/GPT-code-video-skills",
+        "html_url": "https://github.com/zhenbai123/GPT-code-video-skills",
+        "stars": 633,
+        "score": 4,
+        "reason": "提供GPT代码生成视频功能"
+      },
+      {
+        "id": 1493860624,
+        "full_name": "Exploit-Garbage/Plumb",
+        "html_url": "https://github.com/Exploit-Garbage/Plumb",
+        "stars": 536,
+        "score": 4,
+        "reason": "提供漏洞研究工具"
+      },
+      {
+        "id": 1493713699,
+        "full_name": "xsser/agx",
+        "html_url": "https://github.com/xsser/agx",
+        "stars": 489,
+        "score": 4,
+        "reason": "增强Antigravity和Gemini功能"
+      },
+      {
+        "id": 1494762721,
+        "full_name": "Lunarion31/Sweep",
+        "html_url": "https://github.com/Lunarion31/Sweep",
+        "stars": 349,
+        "score": 4,
+        "reason": "提供Mac清理和存储监控功能"
+      }
+    ]
   }
 ]
