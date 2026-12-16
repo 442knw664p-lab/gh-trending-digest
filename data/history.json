@@ -8109,5 +8109,76 @@
         "reason": "金融分析"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "type": "daily",
+    "count": 8,
+    "repos": [
+      {
+        "id": 1494579297,
+        "full_name": "cayden970207/nb3-pixel-character-craft",
+        "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+        "stars": 882,
+        "score": 5,
+        "reason": "功能全面，适用于游戏开发"
+      },
+      {
+        "id": 1495844566,
+        "full_name": "ds-kimi/keytremor",
+        "html_url": "https://github.com/ds-kimi/keytremor",
+        "stars": 575,
+        "score": 4,
+        "reason": "创新技术，有潜在应用价值"
+      },
+      {
+        "id": 1496188667,
+        "full_name": "RitOnchain/awesome-free-fable",
+        "html_url": "https://github.com/RitOnchain/awesome-free-fable",
+        "stars": 433,
+        "score": 4,
+        "reason": "开源AI工具，有实用价值"
+      },
+      {
+        "id": 1494823380,
+        "full_name": "sahenjp/RustXNG",
+        "html_url": "https://github.com/sahenjp/RustXNG",
+        "stars": 299,
+        "score": 4,
+        "reason": "开源元搜索引擎，有实用价值"
+      },
+      {
+        "id": 1495728741,
+        "full_name": "ardov/lumos-ar",
+        "html_url": "https://github.com/ardov/lumos-ar",
+        "stars": 291,
+        "score": 4,
+        "reason": "创新技术，有实用价值"
+      },
+      {
+        "id": 1497116370,
+        "full_name": "EschatiaLabs/localdive",
+        "html_url": "https://github.com/EschatiaLabs/localdive",
+        "stars": 253,
+        "score": 4,
+        "reason": "本地化AI工具，有实用价值"
+      },
+      {
+        "id": 1497571407,
+        "full_name": "lymvista/DeskDive",
+        "html_url": "https://github.com/lymvista/DeskDive",
+        "stars": 237,
+        "score": 4,
+        "reason": "开源AI工具，有实用价值"
+      },
+      {
+        "id": 1495058730,
+        "full_name": "felixpy/tailfin",
+        "html_url": "https://github.com/felixpy/tailfin",
+        "stars": 234,
+        "score": 4,
+        "reason": "创新技术，有实用价值"
+      }
+    ]
   }
 ]
