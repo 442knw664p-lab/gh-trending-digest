@@ -8180,5 +8180,68 @@
         "reason": "创新技术，有实用价值"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "type": "daily",
+    "count": 7,
+    "repos": [
+      {
+        "id": 1498030094,
+        "full_name": "azakhary/humanoit",
+        "html_url": "https://github.com/azakhary/humanoit",
+        "stars": 994,
+        "score": 4,
+        "reason": "适用于3D角色设计和动画"
+      },
+      {
+        "id": 1499319429,
+        "full_name": "SirilLM/siri-llm",
+        "html_url": "https://github.com/SirilLM/siri-llm",
+        "stars": 694,
+        "score": 4,
+        "reason": "个性化AI问答和绘图工具"
+      },
+      {
+        "id": 1496612577,
+        "full_name": "nexu-io/opentv",
+        "html_url": "https://github.com/nexu-io/opentv",
+        "stars": 668,
+        "score": 4,
+        "reason": "视频制作和模板编辑工具"
+      },
+      {
+        "id": 1499238862,
+        "full_name": "TiElixir/blender-anything",
+        "html_url": "https://github.com/TiElixir/blender-anything",
+        "stars": 332,
+        "score": 4,
+        "reason": "Blender场景测量和标记工具"
+      },
+      {
+        "id": 1495797867,
+        "full_name": "Linus-Ma/CryptoPerpML",
+        "html_url": "https://github.com/Linus-Ma/CryptoPerpML",
+        "stars": 249,
+        "score": 4,
+        "reason": "加密货币交易系统，实用性强"
+      },
+      {
+        "id": 1497710712,
+        "full_name": "CharlieDreemur/Anyone3D",
+        "html_url": "https://github.com/CharlieDreemur/Anyone3D",
+        "stars": 242,
+        "score": 4,
+        "reason": "3D人脸编辑工具，实用性强"
+      },
+      {
+        "id": 1498974460,
+        "full_name": "huizhi-ai/AI-IAM",
+        "html_url": "https://github.com/huizhi-ai/AI-IAM",
+        "stars": 234,
+        "score": 4,
+        "reason": "企业级身份管理工具，实用性强"
+      }
+    ]
   }
 ]
