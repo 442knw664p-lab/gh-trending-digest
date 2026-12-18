@@ -8243,5 +8243,84 @@
         "reason": "企业级身份管理工具，实用性强"
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "count": 9,
+    "repos": [
+      {
+        "id": 1498891528,
+        "full_name": "yushu-ing/MacOverseas",
+        "html_url": "https://github.com/yushu-ing/MacOverseas",
+        "stars": 709,
+        "score": 5,
+        "reason": "原生macOS工具，实用性强"
+      },
+      {
+        "id": 1498578373,
+        "full_name": "naklecha/caramel-2",
+        "html_url": "https://github.com/naklecha/caramel-2",
+        "stars": 701,
+        "score": 4,
+        "reason": "独特的语音模型，适用于Mac用户"
+      },
+      {
+        "id": 1499845223,
+        "full_name": "xzx34/PaperDraw",
+        "html_url": "https://github.com/xzx34/PaperDraw",
+        "stars": 692,
+        "score": 4,
+        "reason": "科研绘图辅助工具，提高效率"
+      },
+      {
+        "id": 1497409915,
+        "full_name": "icodehq/icode-dive",
+        "html_url": "https://github.com/icodehq/icode-dive",
+        "stars": 558,
+        "score": 4,
+        "reason": "多模型支持，提升工作效率"
+      },
+      {
+        "id": 1497842155,
+        "full_name": "os6/nocamera",
+        "html_url": "https://github.com/os6/nocamera",
+        "stars": 473,
+        "score": 4,
+        "reason": "创新技术，实用性强"
+      },
+      {
+        "id": 1498843022,
+        "full_name": "voyager-so/physika",
+        "html_url": "https://github.com/voyager-so/physika",
+        "stars": 364,
+        "score": 4,
+        "reason": "物理引擎，支持Blender，适用于游戏开发"
+      },
+      {
+        "id": 1497285959,
+        "full_name": "Valen-Team/open-skydive",
+        "html_url": "https://github.com/Valen-Team/open-skydive",
+        "stars": 326,
+        "score": 4,
+        "reason": "开源桌面AI代理，功能全面"
+      },
+      {
+        "id": 1499377149,
+        "full_name": "xuliang2024/lowb",
+        "html_url": "https://github.com/xuliang2024/lowb",
+        "stars": 308,
+        "score": 4,
+        "reason": "AI订阅卡网比价，功能丰富"
+      },
+      {
+        "id": 1499712222,
+        "full_name": "wesbos/freshbos",
+        "html_url": "https://github.com/wesbos/freshbos",
+        "stars": 304,
+        "score": 4,
+        "reason": "自托管的会计软件，适合中小型企业"
+      }
+    ]
   }
 ]
