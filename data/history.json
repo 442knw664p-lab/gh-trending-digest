@@ -8322,5 +8322,92 @@
         "reason": "自托管的会计软件，适合中小型企业"
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1500399727,
+        "full_name": "jonathanmuller/NoModem",
+        "html_url": "https://github.com/jonathanmuller/NoModem",
+        "stars": 6014,
+        "score": 4,
+        "reason": "创新技术"
+      },
+      {
+        "id": 1500150563,
+        "full_name": "web-casa/divemakeup",
+        "html_url": "https://github.com/web-casa/divemakeup",
+        "stars": 1081,
+        "score": 4,
+        "reason": "实用工具"
+      },
+      {
+        "id": 1500215143,
+        "full_name": "jd-opensource/AnyDive",
+        "html_url": "https://github.com/jd-opensource/AnyDive",
+        "stars": 656,
+        "score": 4,
+        "reason": "多功能框架"
+      },
+      {
+        "id": 1503684455,
+        "full_name": "Dreamulworship/Lossless-Scaling-2026",
+        "html_url": "https://github.com/Dreamulworship/Lossless-Scaling-2026",
+        "stars": 488,
+        "score": 4,
+        "reason": "无损处理"
+      },
+      {
+        "id": 1500173203,
+        "full_name": "challmy/Sharkode",
+        "html_url": "https://github.com/challmy/Sharkode",
+        "stars": 430,
+        "score": 4,
+        "reason": "便捷控制"
+      },
+      {
+        "id": 1500854323,
+        "full_name": "AryaBandhu/jiwa",
+        "html_url": "https://github.com/AryaBandhu/jiwa",
+        "stars": 270,
+        "score": 4,
+        "reason": "多语言支持"
+      },
+      {
+        "id": 1502305272,
+        "full_name": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
+        "html_url": "https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS",
+        "stars": 269,
+        "score": 4,
+        "reason": "多功能SDK"
+      },
+      {
+        "id": 1502000283,
+        "full_name": "QazSmartVision-AI/FaceSDK-Windows-Linux",
+        "html_url": "https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux",
+        "stars": 252,
+        "score": 4,
+        "reason": "人脸识别"
+      },
+      {
+        "id": 1502314263,
+        "full_name": "nekt0/free-trading-apis",
+        "html_url": "https://github.com/nekt0/free-trading-apis",
+        "stars": 247,
+        "score": 4,
+        "reason": "免费API"
+      },
+      {
+        "id": 1501384245,
+        "full_name": "JoasASantos/artex-arsenal-kit",
+        "html_url": "https://github.com/JoasASantos/artex-arsenal-kit",
+        "stars": 247,
+        "score": 4,
+        "reason": "升级套件"
+      }
+    ]
   }
 ]
