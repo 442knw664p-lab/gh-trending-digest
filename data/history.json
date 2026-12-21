@@ -8409,5 +8409,44 @@
         "reason": "升级套件"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "type": "daily",
+    "count": 4,
+    "repos": [
+      {
+        "id": 1502548912,
+        "full_name": "Bndrwe/bob",
+        "html_url": "https://github.com/Bndrwe/bob",
+        "stars": 2534,
+        "score": 4,
+        "reason": "适用于AI代理的3D建模工具"
+      },
+      {
+        "id": 1503106147,
+        "full_name": "khanhduytran0/3uFPSync",
+        "html_url": "https://github.com/khanhduytran0/3uFPSync",
+        "stars": 1770,
+        "score": 4,
+        "reason": "安装FairPlay凭据的脚本"
+      },
+      {
+        "id": 1503435991,
+        "full_name": "tiestorekeeperclient/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop",
+        "stars": 1529,
+        "score": 4,
+        "reason": "无损缩放图像和视频的工具"
+      },
+      {
+        "id": 1503565304,
+        "full_name": "RitOnchain/opentick",
+        "html_url": "https://github.com/RitOnchain/opentick",
+        "stars": 1085,
+        "score": 4,
+        "reason": "简洁的TradingView替代品"
+      }
+    ]
   }
 ]
