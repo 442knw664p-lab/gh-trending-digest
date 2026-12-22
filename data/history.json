@@ -8448,5 +8448,148 @@
         "reason": "简洁的TradingView替代品"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "daily",
+    "count": 17,
+    "repos": [
+      {
+        "id": 1503702522,
+        "full_name": "Sudhendra/pretrain-index",
+        "html_url": "https://github.com/Sudhendra/pretrain-index",
+        "stars": 1692,
+        "score": 4,
+        "reason": "提供预训练知识库和API"
+      },
+      {
+        "id": 1503632356,
+        "full_name": "soci-art/3uFPSync-iOS",
+        "html_url": "https://github.com/soci-art/3uFPSync-iOS",
+        "stars": 912,
+        "score": 4,
+        "reason": "支持原生加密和无线配对"
+      },
+      {
+        "id": 1504807038,
+        "full_name": "cicinauramaya/NemesIIS-Mitigation",
+        "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+        "stars": 435,
+        "score": 4,
+        "reason": "针对特定漏洞的防护工具"
+      },
+      {
+        "id": 1503467925,
+        "full_name": "3merillon/mote",
+        "html_url": "https://github.com/3merillon/mote",
+        "stars": 349,
+        "score": 4,
+        "reason": "基于WebGPU的全景绘制工具"
+      },
+      {
+        "id": 1504323923,
+        "full_name": "codejunkie99/zerochrome",
+        "html_url": "https://github.com/codejunkie99/zerochrome",
+        "stars": 333,
+        "score": 4,
+        "reason": "高性能视频引擎"
+      },
+      {
+        "id": 1504013475,
+        "full_name": "ycwdjb599-hub/ThreadFit",
+        "html_url": "https://github.com/ycwdjb599-hub/ThreadFit",
+        "stars": 240,
+        "score": 4,
+        "reason": "交互式布料模拟器"
+      },
+      {
+        "id": 1505624592,
+        "full_name": "ktiays/UiUi",
+        "html_url": "https://github.com/ktiays/UiUi",
+        "stars": 238,
+        "score": 4,
+        "reason": "跨平台UI框架"
+      },
+      {
+        "id": 1503983509,
+        "full_name": "mihawk-99/PS5_Mariachii",
+        "html_url": "https://github.com/mihawk-99/PS5_Mariachii",
+        "stars": 236,
+        "score": 4,
+        "reason": "PS5仿真器"
+      },
+      {
+        "id": 1504466829,
+        "full_name": "hitxueliang/cancel-without-pain",
+        "html_url": "https://github.com/hitxueliang/cancel-without-pain",
+        "stars": 233,
+        "score": 4,
+        "reason": "提供直接取消订阅的解决方案"
+      },
+      {
+        "id": 1505139667,
+        "full_name": "SaveRift/ViceExchange",
+        "html_url": "https://github.com/SaveRift/ViceExchange",
+        "stars": 227,
+        "score": 4,
+        "reason": "GTA VI存档编辑器"
+      },
+      {
+        "id": 1504098501,
+        "full_name": "zhu-j-faceonlive/Chotu-TTS",
+        "html_url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+        "stars": 226,
+        "score": 4,
+        "reason": "轻量级TTS工具"
+      },
+      {
+        "id": 1504974345,
+        "full_name": "yaojingang/AIChat",
+        "html_url": "https://github.com/yaojingang/AIChat",
+        "stars": 222,
+        "score": 4,
+        "reason": "企业级AI客服系统"
+      },
+      {
+        "id": 1502924525,
+        "full_name": "ShuaixinHuang/sculta-rattle",
+        "html_url": "https://github.com/ShuaixinHuang/sculta-rattle",
+        "stars": 217,
+        "score": 4,
+        "reason": "开源3D建模引擎"
+      },
+      {
+        "id": 1502715236,
+        "full_name": "GloriousEggroll/openbnet",
+        "html_url": "https://github.com/GloriousEggroll/openbnet",
+        "stars": 216,
+        "score": 4,
+        "reason": "开源的Battle.net客户端"
+      },
+      {
+        "id": 1505568610,
+        "full_name": "madriztra/Madify",
+        "html_url": "https://github.com/madriztra/Madify",
+        "stars": 215,
+        "score": 4,
+        "reason": "轻量级浏览器"
+      },
+      {
+        "id": 1506196566,
+        "full_name": "adhikary97/RingScope",
+        "html_url": "https://github.com/adhikary97/RingScope",
+        "stars": 214,
+        "score": 4,
+        "reason": "Oura Ring 4仪表板"
+      },
+      {
+        "id": 1504885598,
+        "full_name": "Return7-T/hd2d-world-builder",
+        "html_url": "https://github.com/Return7-T/hd2d-world-builder",
+        "stars": 212,
+        "score": 4,
+        "reason": "HD-2D地图构建工具"
+      }
+    ]
   }
 ]
