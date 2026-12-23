@@ -8591,5 +8591,36 @@
         "reason": "HD-2D地图构建工具"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1505220364,
+        "full_name": "21ar/open-ui",
+        "html_url": "https://github.com/21ar/open-ui",
+        "stars": 2911,
+        "score": 4,
+        "reason": "提供实用设计资源"
+      },
+      {
+        "id": 1504593201,
+        "full_name": "qybaihe/skyphone",
+        "html_url": "https://github.com/qybaihe/skyphone",
+        "stars": 861,
+        "score": 4,
+        "reason": "跨平台手机控制工具"
+      },
+      {
+        "id": 1504124340,
+        "full_name": "zhu-j-faceonlive/diffusers.js",
+        "html_url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+        "stars": 235,
+        "score": 4,
+        "reason": "AI内容生成工具"
+      }
+    ]
   }
 ]
