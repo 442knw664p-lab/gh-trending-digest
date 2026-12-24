@@ -8622,5 +8622,36 @@
         "reason": "AI内容生成工具"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1509043288,
+        "full_name": "southforemancrack/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop",
+        "stars": 729,
+        "score": 4,
+        "reason": "支持多种格式和算法"
+      },
+      {
+        "id": 1507858237,
+        "full_name": "erfanzar/inferrax",
+        "html_url": "https://github.com/erfanzar/inferrax",
+        "stars": 464,
+        "score": 4,
+        "reason": "适用于Apple Silicon"
+      },
+      {
+        "id": 1507245078,
+        "full_name": "taylorotwell/tables",
+        "html_url": "https://github.com/taylorotwell/tables",
+        "stars": 343,
+        "score": 4,
+        "reason": "原生macOS应用"
+      }
+    ]
   }
 ]
