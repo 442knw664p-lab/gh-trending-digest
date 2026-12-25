@@ -8653,5 +8653,52 @@
         "reason": "原生macOS应用"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1510069953,
+        "full_name": "yetone/alma",
+        "html_url": "https://github.com/yetone/alma",
+        "stars": 2772,
+        "score": 5,
+        "reason": "跨平台AI代理工具"
+      },
+      {
+        "id": 1509446859,
+        "full_name": "adaptyteam/paywall-expert",
+        "html_url": "https://github.com/adaptyteam/paywall-expert",
+        "stars": 1146,
+        "score": 5,
+        "reason": "支付墙和定价决策工具"
+      },
+      {
+        "id": 1506359328,
+        "full_name": "khang99kl/ai-pentest",
+        "html_url": "https://github.com/khang99kl/ai-pentest",
+        "stars": 1173,
+        "score": 4,
+        "reason": "成人AI内容生成"
+      },
+      {
+        "id": 1506359328,
+        "full_name": "khang99kl/ai-pentest",
+        "html_url": "https://github.com/khang99kl/ai-pentest",
+        "stars": 1173,
+        "score": 4,
+        "reason": "AI渗透测试工具"
+      },
+      {
+        "id": 1506359328,
+        "full_name": "khang99kl/ai-pentest",
+        "html_url": "https://github.com/khang99kl/ai-pentest",
+        "stars": 1173,
+        "score": 4,
+        "reason": "OpenWrt控制台"
+      }
+    ]
   }
 ]
