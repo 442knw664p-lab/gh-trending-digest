@@ -8700,5 +8700,148 @@
         "reason": "OpenWrt控制台"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "type": "daily",
+    "count": 17,
+    "repos": [
+      {
+        "id": 1508604490,
+        "full_name": "cihataykas/talktofit-3d-exercises",
+        "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
+        "stars": 782,
+        "score": 5,
+        "reason": "实用锻炼工具"
+      },
+      {
+        "id": 1510691550,
+        "full_name": "fursonek/smooth",
+        "html_url": "https://github.com/fursonek/smooth",
+        "stars": 3597,
+        "score": 4,
+        "reason": "为Windows 11提供实用工具"
+      },
+      {
+        "id": 1511861985,
+        "full_name": "anomalyco/bloodshot",
+        "html_url": "https://github.com/anomalyco/bloodshot",
+        "stars": 865,
+        "score": 4,
+        "reason": "为Blood语言开发者提供工具"
+      },
+      {
+        "id": 1508306439,
+        "full_name": "imetn/homelab-os",
+        "html_url": "https://github.com/imetn/homelab-os",
+        "stars": 713,
+        "score": 4,
+        "reason": "针对OpenWrt的实用工具"
+      },
+      {
+        "id": 1511877451,
+        "full_name": "context-dot-dev/blood-browser",
+        "html_url": "https://github.com/context-dot-dev/blood-browser",
+        "stars": 691,
+        "score": 4,
+        "reason": "提供多种Web技术支持"
+      },
+      {
+        "id": 1510512289,
+        "full_name": "graphviceroymodify/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/graphviceroymodify/Lossless-Scaling-Desktop",
+        "stars": 626,
+        "score": 4,
+        "reason": "提供无损缩放功能"
+      },
+      {
+        "id": 1508276572,
+        "full_name": "zidhuship/silvex",
+        "html_url": "https://github.com/zidhuship/silvex",
+        "stars": 593,
+        "score": 4,
+        "reason": "针对Apple Silicon的游戏启动器"
+      },
+      {
+        "id": 1510687439,
+        "full_name": "Abomination81/magic-scraper",
+        "html_url": "https://github.com/Abomination81/magic-scraper",
+        "stars": 557,
+        "score": 4,
+        "reason": "实用的数据提取工具"
+      },
+      {
+        "id": 1508202696,
+        "full_name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+        "html_url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
+        "stars": 509,
+        "score": 4,
+        "reason": "提供自动化加固功能"
+      },
+      {
+        "id": 1508212837,
+        "full_name": "owencherry/CVE-2026-142748-Defender",
+        "html_url": "https://github.com/owencherry/CVE-2026-142748-Defender",
+        "stars": 496,
+        "score": 4,
+        "reason": "提供安全防护工具"
+      },
+      {
+        "id": 1508191879,
+        "full_name": "owencherry/NemesIIS-Shield",
+        "html_url": "https://github.com/owencherry/NemesIIS-Shield",
+        "stars": 470,
+        "score": 4,
+        "reason": "提供安全防护工具"
+      },
+      {
+        "id": 1509008695,
+        "full_name": "Meenic/firing-order",
+        "html_url": "https://github.com/Meenic/firing-order",
+        "stars": 436,
+        "score": 4,
+        "reason": "提供独特的模拟体验"
+      },
+      {
+        "id": 1510867633,
+        "full_name": "brocketdesign/cat-cursor",
+        "html_url": "https://github.com/brocketdesign/cat-cursor",
+        "stars": 429,
+        "score": 4,
+        "reason": "提供个性化指针样式"
+      },
+      {
+        "id": 1509377188,
+        "full_name": "danielwh2/dormer",
+        "html_url": "https://github.com/danielwh2/dormer",
+        "stars": 420,
+        "score": 4,
+        "reason": "提供渲染引擎工具"
+      },
+      {
+        "id": 1508819580,
+        "full_name": "missuo/MitmCat",
+        "html_url": "https://github.com/missuo/MitmCat",
+        "stars": 385,
+        "score": 4,
+        "reason": "提供MITM代理功能"
+      },
+      {
+        "id": 1508755802,
+        "full_name": "taisuii/cve-2026-114015-capture",
+        "html_url": "https://github.com/taisuii/cve-2026-114015-capture",
+        "stars": 373,
+        "score": 4,
+        "reason": "提供安全测试工具"
+      },
+      {
+        "id": 1509690247,
+        "full_name": "garycaogan/gary-hometown-3d",
+        "html_url": "https://github.com/garycaogan/gary-hometown-3d",
+        "stars": 362,
+        "score": 4,
+        "reason": "提供渲染场景和代码"
+      }
+    ]
   }
 ]
