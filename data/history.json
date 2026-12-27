@@ -8843,5 +8843,60 @@
         "reason": "提供渲染场景和代码"
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "daily",
+    "count": 6,
+    "repos": [
+      {
+        "id": 1510826636,
+        "full_name": "Symbolia-Assurance/hybrid-cls-v2",
+        "html_url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+        "stars": 1050,
+        "score": 4,
+        "reason": "适用于需要高效缓存和预填充的工具"
+      },
+      {
+        "id": 1511970976,
+        "full_name": "everettjf/PocketNT",
+        "html_url": "https://github.com/everettjf/PocketNT",
+        "stars": 747,
+        "score": 4,
+        "reason": "适用于需要在Android上运行ARM64程序的开发者"
+      },
+      {
+        "id": 1512301627,
+        "full_name": "ThornMinister31/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+        "stars": 713,
+        "score": 4,
+        "reason": "适用于需要无损缩放图像和视频的开发者"
+      },
+      {
+        "id": 1509412296,
+        "full_name": "erkamyaman/blood-native",
+        "html_url": "https://github.com/erkamyaman/blood-native",
+        "stars": 374,
+        "score": 4,
+        "reason": "适用于需要快速构建原生应用的开发者"
+      },
+      {
+        "id": 1510086073,
+        "full_name": "Ajian-Motion/ajian-motion",
+        "html_url": "https://github.com/Ajian-Motion/ajian-motion",
+        "stars": 343,
+        "score": 4,
+        "reason": "适用于需要创建程序性人物动画的开发者"
+      },
+      {
+        "id": 1510283247,
+        "full_name": "Angelydapeely56/Mystify",
+        "html_url": "https://github.com/Angelydapeely56/Mystify",
+        "stars": 341,
+        "score": 4,
+        "reason": "适用于需要Spotify桌面客户端的开发者"
+      }
+    ]
   }
 ]
