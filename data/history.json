@@ -8898,5 +8898,84 @@
         "reason": "适用于需要Spotify桌面客户端的开发者"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "count": 9,
+    "repos": [
+      {
+        "id": 1511554330,
+        "full_name": "rysana-os/ftlc",
+        "html_url": "https://github.com/rysana-os/ftlc",
+        "stars": 1742,
+        "score": 5,
+        "reason": "开发者必备工具"
+      },
+      {
+        "id": 1512507954,
+        "full_name": "RysanaOS/FTLC",
+        "html_url": "https://github.com/RysanaOS/FTLC",
+        "stars": 357,
+        "score": 5,
+        "reason": "开发者必备工具"
+      },
+      {
+        "id": 1511365637,
+        "full_name": "rammcodes/rust-studio",
+        "html_url": "https://github.com/rammcodes/rust-studio",
+        "stars": 297,
+        "score": 5,
+        "reason": "开发者必备工具"
+      },
+      {
+        "id": 1511175893,
+        "full_name": "parthkhxndelwal/whats-rs",
+        "html_url": "https://github.com/parthkhxndelwal/whats-rs",
+        "stars": 287,
+        "score": 5,
+        "reason": "开发者必备工具"
+      },
+      {
+        "id": 1513749387,
+        "full_name": "DoneitP1/DepBisect",
+        "html_url": "https://github.com/DoneitP1/DepBisect",
+        "stars": 254,
+        "score": 5,
+        "reason": "开发者必备工具"
+      },
+      {
+        "id": 1511896409,
+        "full_name": "Keven-Crick/esp32-space-observatory",
+        "html_url": "https://github.com/Keven-Crick/esp32-space-observatory",
+        "stars": 375,
+        "score": 4,
+        "reason": "开发者工具"
+      },
+      {
+        "id": 1511521243,
+        "full_name": "AliSharjeell/BUADive",
+        "html_url": "https://github.com/AliSharjeell/BUADive",
+        "stars": 338,
+        "score": 4,
+        "reason": "开发者工具"
+      },
+      {
+        "id": 1512407918,
+        "full_name": "SSS-Sunshine/QwenDive",
+        "html_url": "https://github.com/SSS-Sunshine/QwenDive",
+        "stars": 311,
+        "score": 4,
+        "reason": "开发者工具"
+      },
+      {
+        "id": 1511623302,
+        "full_name": "madewithcue/cuedesign",
+        "html_url": "https://github.com/madewithcue/cuedesign",
+        "stars": 300,
+        "score": 4,
+        "reason": "前端开发工具"
+      }
+    ]
   }
 ]
