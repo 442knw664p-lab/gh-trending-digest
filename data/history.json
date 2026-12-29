@@ -8977,5 +8977,76 @@
         "reason": "前端开发工具"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "type": "daily",
+    "count": 8,
+    "repos": [
+      {
+        "id": 1515372708,
+        "full_name": "Lavenderbytreat/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+        "stars": 1043,
+        "score": 5,
+        "reason": "无损缩放功能实用"
+      },
+      {
+        "id": 1514605974,
+        "full_name": "zhinea/tinydroid",
+        "html_url": "https://github.com/zhinea/tinydroid",
+        "stars": 1014,
+        "score": 5,
+        "reason": "轻量级模拟器"
+      },
+      {
+        "id": 1511976974,
+        "full_name": "ashhart/HKV",
+        "html_url": "https://github.com/ashhart/HKV",
+        "stars": 786,
+        "score": 4,
+        "reason": "Python数据库工具"
+      },
+      {
+        "id": 1515366222,
+        "full_name": "kathaleenprahm/Disk-sentinel-cli",
+        "html_url": "https://github.com/kathaleenprahm/Disk-sentinel-cli",
+        "stars": 372,
+        "score": 4,
+        "reason": "磁盘健康监控"
+      },
+      {
+        "id": 1515375086,
+        "full_name": "kathaleenprahm/Local-grammar-guard",
+        "html_url": "https://github.com/kathaleenprahm/Local-grammar-guard",
+        "stars": 367,
+        "score": 4,
+        "reason": "本地化语法检查"
+      },
+      {
+        "id": 1515385260,
+        "full_name": "kathaleenprahm/Sentinel-edr-lite",
+        "html_url": "https://github.com/kathaleenprahm/Sentinel-edr-lite",
+        "stars": 362,
+        "score": 4,
+        "reason": "终端检测与响应"
+      },
+      {
+        "id": 1513304641,
+        "full_name": "Itskorrah/system-lens",
+        "html_url": "https://github.com/Itskorrah/system-lens",
+        "stars": 325,
+        "score": 4,
+        "reason": "系统优化工具"
+      },
+      {
+        "id": 1515525498,
+        "full_name": "every-app/openhawk",
+        "html_url": "https://github.com/every-app/openhawk",
+        "stars": 309,
+        "score": 4,
+        "reason": "开源分析工具"
+      }
+    ]
   }
 ]
