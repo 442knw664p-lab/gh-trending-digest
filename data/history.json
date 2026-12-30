@@ -9048,5 +9048,116 @@
         "reason": "开源分析工具"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "type": "daily",
+    "count": 13,
+    "repos": [
+      {
+        "id": 1516403733,
+        "full_name": "andrew-babo/gflow4ai",
+        "html_url": "https://github.com/andrew-babo/gflow4ai",
+        "stars": 2095,
+        "score": 5,
+        "reason": "功能强大，适用于AI创作"
+      },
+      {
+        "id": 1514814516,
+        "full_name": "NarYuki/Droidmony",
+        "html_url": "https://github.com/NarYuki/Droidmony",
+        "stars": 1967,
+        "score": 4,
+        "reason": "跨平台兼容性高"
+      },
+      {
+        "id": 1517209808,
+        "full_name": "FogTsuchikage/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
+        "stars": 1108,
+        "score": 4,
+        "reason": "无损处理，格式多样"
+      },
+      {
+        "id": 1514856878,
+        "full_name": "WindySha/WinDroid",
+        "html_url": "https://github.com/WindySha/WinDroid",
+        "stars": 729,
+        "score": 4,
+        "reason": "跨平台运行Windows应用"
+      },
+      {
+        "id": 1515741845,
+        "full_name": "anomalyco/switchblade",
+        "html_url": "https://github.com/anomalyco/switchblade",
+        "stars": 652,
+        "score": 4,
+        "reason": "功能丰富的启动器"
+      },
+      {
+        "id": 1515456201,
+        "full_name": "elsyegvirre/Clipboard-crypto-guard",
+        "html_url": "https://github.com/elsyegvirre/Clipboard-crypto-guard",
+        "stars": 478,
+        "score": 4,
+        "reason": "保护剪贴板安全"
+      },
+      {
+        "id": 1515465395,
+        "full_name": "elsyegvirre/Priv-esc-auditor",
+        "html_url": "https://github.com/elsyegvirre/Priv-esc-auditor",
+        "stars": 466,
+        "score": 4,
+        "reason": "系统安全加固"
+      },
+      {
+        "id": 1514781827,
+        "full_name": "kevinzhow/mili-tts",
+        "html_url": "https://github.com/kevinzhow/mili-tts",
+        "stars": 402,
+        "score": 4,
+        "reason": "轻量级，性能优异"
+      },
+      {
+        "id": 1516434041,
+        "full_name": "s-kris/transfuse",
+        "html_url": "https://github.com/s-kris/transfuse",
+        "stars": 370,
+        "score": 4,
+        "reason": "轻量级，功能全面"
+      },
+      {
+        "id": 1516276481,
+        "full_name": "stlin256/paper-broadside",
+        "html_url": "https://github.com/stlin256/paper-broadside",
+        "stars": 312,
+        "score": 4,
+        "reason": "研究工具，提高论文质量"
+      },
+      {
+        "id": 1515187651,
+        "full_name": "HHAKOBIAN/claudus",
+        "html_url": "https://github.com/HHAKOBIAN/claudus",
+        "stars": 310,
+        "score": 4,
+        "reason": "代码编辑和AI辅助"
+      },
+      {
+        "id": 1515953000,
+        "full_name": "rileycx/better-microcopy",
+        "html_url": "https://github.com/rileycx/better-microcopy",
+        "stars": 301,
+        "score": 4,
+        "reason": "提升代码可读性"
+      },
+      {
+        "id": 1516759185,
+        "full_name": "R44VC0RP/bleed",
+        "html_url": "https://github.com/R44VC0RP/bleed",
+        "stars": 293,
+        "score": 4,
+        "reason": "多功能的在线设计工具"
+      }
+    ]
   }
 ]
