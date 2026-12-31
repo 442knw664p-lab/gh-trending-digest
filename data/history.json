@@ -9159,5 +9159,52 @@
         "reason": "多功能的在线设计工具"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1518415022,
+        "full_name": "DeadInternetStudios/wet-pixels",
+        "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "stars": 2808,
+        "score": 5,
+        "reason": "提供实时3D效果"
+      },
+      {
+        "id": 1518505458,
+        "full_name": "Spynovastaple/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+        "stars": 1154,
+        "score": 4,
+        "reason": "无损缩放"
+      },
+      {
+        "id": 1515697284,
+        "full_name": "colombo-77/Trapman",
+        "html_url": "https://github.com/colombo-77/Trapman",
+        "stars": 988,
+        "score": 4,
+        "reason": "针对AI攻击"
+      },
+      {
+        "id": 1517932807,
+        "full_name": "AffPapa/Kaban",
+        "html_url": "https://github.com/AffPapa/Kaban",
+        "stars": 902,
+        "score": 4,
+        "reason": "独立配置文件"
+      },
+      {
+        "id": 1514621812,
+        "full_name": "thumanggors/cancut",
+        "html_url": "https://github.com/thumanggors/cancut",
+        "stars": 513,
+        "score": 4,
+        "reason": "无水印编辑器"
+      }
+    ]
   }
 ]
