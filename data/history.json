@@ -9206,5 +9206,52 @@
         "reason": "无水印编辑器"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1516241454,
+        "full_name": "mino-minomushi/NatuPy",
+        "html_url": "https://github.com/mino-minomushi/NatuPy",
+        "stars": 1833,
+        "score": 4,
+        "reason": "科学研究和动画制作相关"
+      },
+      {
+        "id": 1517775349,
+        "full_name": "toyxyz/Anime-Character-AI-Guide",
+        "html_url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+        "stars": 645,
+        "score": 4,
+        "reason": "动漫角色建模相关"
+      },
+      {
+        "id": 1517313547,
+        "full_name": "ai-forever/Kandinsky3D",
+        "html_url": "https://github.com/ai-forever/Kandinsky3D",
+        "stars": 451,
+        "score": 4,
+        "reason": "3D建模相关"
+      },
+      {
+        "id": 1518993762,
+        "full_name": "KinGao294/voicedive",
+        "html_url": "https://github.com/KinGao294/voicedive",
+        "stars": 349,
+        "score": 4,
+        "reason": "语音控制相关"
+      },
+      {
+        "id": 1517050653,
+        "full_name": "sunmodza/picgrep",
+        "html_url": "https://github.com/sunmodza/picgrep",
+        "stars": 334,
+        "score": 4,
+        "reason": "图像搜索相关"
+      }
+    ]
   }
 ]
