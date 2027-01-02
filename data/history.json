@@ -9253,5 +9253,52 @@
         "reason": "图像搜索相关"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1519318164,
+        "full_name": "chayanforyou/OpenScanner",
+        "html_url": "https://github.com/chayanforyou/OpenScanner",
+        "stars": 682,
+        "score": 5,
+        "reason": "文档齐全，功能强大"
+      },
+      {
+        "id": 1519128102,
+        "full_name": "yasirnoori/unslop-dashboard",
+        "html_url": "https://github.com/yasirnoori/unslop-dashboard",
+        "stars": 1449,
+        "score": 4,
+        "reason": "提升仪表盘设计感"
+      },
+      {
+        "id": 1518261808,
+        "full_name": "Accio-org/SkyCUA",
+        "html_url": "https://github.com/Accio-org/SkyCUA",
+        "stars": 1310,
+        "score": 4,
+        "reason": "实时使用监控工具"
+      },
+      {
+        "id": 1521075088,
+        "full_name": "Momentumicompact/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+        "stars": 1150,
+        "score": 4,
+        "reason": "无损缩放工具"
+      },
+      {
+        "id": 1519095028,
+        "full_name": "harshabuddala/bloodytube",
+        "html_url": "https://github.com/harshabuddala/bloodytube",
+        "stars": 682,
+        "score": 4,
+        "reason": "音乐播放器"
+      }
+    ]
   }
 ]
